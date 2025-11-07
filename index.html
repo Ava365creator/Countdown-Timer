@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Countdown Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Event Countdown Timer</h1>
+        <div class="input-section">
+            <input type="date" id="eventDate" required>
+            <input type="time" id="eventTime">
+            <button id="startButton">Start Countdown</button>
+        </div>
+        <div class="countdown-section">
+            <div class="countdown-item">
+                <span id="years">0</span>
+                <span class="label">Years</span>
+            </div>
+            <div class="countdown-item">
+                <span id="months">0</span>
+                <span class="label">Months</span>
+            </div>
+            <div class="countdown-item">
+                <span id="days">0</span>
+                <span class="label">Days</span>
+            </div>
+            <div class="countdown-item">
+                <span id="hours">0</span>
+                <span class="label">Hours</span>
+            </div>
+            <div class="countdown-item">
+                <span id="minutes">0</span>
+                <span class="label">Minutes</span>
+            </div>
+            <div class="countdown-item">
+                <span id="seconds">0</span>
+                <span class="label">Seconds</span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
